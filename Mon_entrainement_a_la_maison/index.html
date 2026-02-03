@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le site web de l'etudiant Natanael</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section id="accueil" class="accueil">
+    <h1>Bienvenue sur mon site !</h1>
+    <p>Salut ! Je m'appelle Natanael et je suis passionné par le développement web, la programmation et les nouvelles technologies.  
+    Ici, tu découvriras mes projets, mes loisirs, mes recherches interactives et un peu plus sur moi.  
+    Explore le site, amuse-toi et n'hésite pas à me contacter si tu veux échanger ou collaborer !</p>
+</section>
+     <div class="menu-flottant">
+        <label><input type="radio" name="nav" onclick="document.querySelector('#apropos').scrollIntoView({behavior:'smooth'})"> À propos</label>
+        <label><input type="radio" name="nav" onclick="document.querySelector('#activites').scrollIntoView({behavior:'smooth'})"> Activités</label>
+        <label><input type="radio" name="nav" onclick="document.querySelector('#recherches').scrollIntoView({behavior:'smooth'})"> Recherches</label>
+        <label><input type="radio" name="nav" onclick="document.querySelector('#loisirs').scrollIntoView({behavior:'smooth'})"> Loisirs</label>
+        <label><input type="radio" name="nav" onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})"> Contact</label>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Le site web de l'etudiant Natanael</h1>
+        <nav>
+            <a href="#activites">Activités</a>
+            <a href="#recherches">Mes Recherches</a>
+             <a href="#loisirs">Loisirs</a>
+            <a href="#footer">Contact</a>
+        </nav>
+    </header>
+    <!-- SECTION DESCRIPTION / A PROPOS -->
+     <section id="apropos" class="apropos">
+    <div class="profil">
+        <img src="image10.jpg"alt="Photo de Natanael" class="photo-profil">
+        <h2></h2>
+        <p>Bonjour, je m'appelle Natanael. Je suis passionné par le développement web et les nouvelles technologies...</p>
+    </div>
+</section>
+<section id="apropos" class="apropos">
+    <h2>À propos de moi</h2>
+    <p>
+        Bonjour ! Je m'appelle <strong>Kouassi Kouassi Natanael</strong>, étudiant en Licence 1 de Génie Logiciel.
+        Passionné par le développement informatique et les nouvelles technologies, je développe des projets en 
+        programmation web, Python et systèmes informatiques. <br><br>
+        Mon ambition est de poursuivre mes études en ingénierie des projets informatiques et de contribuer à 
+        la création de solutions innovantes. J'aime apprendre continuellement, relever des défis et travailler 
+        sur des projets qui font la différence.
+    </p>
+    <div class="competences">
+    <p>HTML</p>
+    <div class="bar"><div class="progress" style="width:90%"></div></div>
+
+    <p>CSS</p>
+    <div class="bar"><div class="progress" style="width:85%"></div></div>
+
+    <p>Python</p>
+    <div class="bar"><div class="progress" style="width:80%"></div></div>
+</div>
+</section>
+
+    <!-- SECTION ACTIVITES -->
+     <div class="retour-menu">
+    <label>
+        <input type="radio" name="navigation" onclick="retourMenu()">
+        Retour au menu principal
+    </label>
+</div>
+    <section id="activites" class="activites">
+        <h2>Mes Activités</h2>
+        <div class="galerie">
+            <div class="image-item">
+                <img src="image2.jpg" alt="activité 1">
+                <p>Activité 1</p>
+            </div>
+            <div class="image-item">
+                <img src="image3.png" alt="activité 2">
+
+                <p>Activité 2</p>
+            </div>
+            <div class="image-item">
+                <img src="image4.jpg" alt="activité 3">
+                <p>Activité 3</p>
+            </div>
+            <div class="image-item">
+                <img src="image5.png" alt="activité 4">
+                <p>Activité 4</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION RECHERCHES CHATGPT -->
+     <div class="retour-menu">
+    <label>
+        <input type="radio" name="navigation" onclick="retourMenu()">
+        Retour au menu principal
+    </label>
+</div>
+    <section id="recherches" class="recherches">
+        <h2>Mes Recherches ChatGPT</h2>
+        <p>Clique sur une recherche pour l’ouvrir, ou modifie/supprime :</p>
+
+        <div id="liste-recherches" class="boutons">
+            <div class="recherche-item">
+                <input type="radio" name="search" onclick="ouvrirRecherche('HTML CSS JS')">
+                <span>HTML, CSS, JS</span>
+                <button onclick="modifierRecherche(this)">Modifier</button>
+                <button onclick="supprimerRecherche(this)">Supprimer</button>
+            </div>
+            <div class="recherche-item">
+                <input type="radio" name="search" onclick="ouvrirRecherche('Python fonction')">
+                <span>Python fonction</span>
+                <button onclick="modifierRecherche(this)">Modifier</button>
+                <button onclick="supprimerRecherche(this)">Supprimer</button>
+            </div>
+        </div>
+        <!-- SECTION LOISIRS -->
+         <div class="retour-menu">
+    <label>
+        <input type="radio" name="navigation" onclick="retourMenu()">
+        Retour au menu principal
+    </label>
+</div>
+<section id="loisirs" class="loisirs">
+    <h2>Mes Loisirs</h2>
+    <!-- ACCORDÉON POUR LES LOISIRS -->
+    <div class="accordeon-item">
+        <button class="acc-btn">Programmation et développement web</button>
+        <div class="acc-content">
+            <p>Création de sites web, scripts en Python, projets informatiques.</p>
+        </div>
+    </div>
+    <div class="accordeon-item">
+        <button class="acc-btn">Lecture et apprentissage</button>
+        <div class="acc-content">
+            <p>Lecture de video sur youtube.</p>
+        </div>
+    </div>
+    <div class="accordeon-item">
+        <button class="acc-btn">Musique</button>
+        <div class="acc-content">
+            <p>J’écoute beaucoup le RapIvoire, en particulier Himra et Jojo le Barbu, mais aussi Paulo le Chakal. J’aime découvrir de nouveaux sons et suivre les artistes locaux.</p>
+        <p>En plus de la musique, j’apprécie jouer à des jeux créatifs et stratégiques.</p>
+        </div>
+    </div>
+</section>
+
+    <ul>
+        <li>Programmation et développement web</li>
+        <li>Lecture et apprentissage</li>
+        <li>Musique (himra)</li>
+        <li>Sport et fitness</li>
+    </ul>
+</section>
+     <!-- SECTION CONTACT --><div class="retour-menu">
+    <label>
+        <input type="radio" name="navigation" onclick="retourMenu()">
+        Retour au menu principal
+    </label>
+</div>
+<section id="contact" class="contact">
+    <h2>Mes Contacts</h2>
+    <p>Vous pouvez me contacter via :</p>
+    <ul>
+        <li>Email : <a href="mailto:nathanaelkouassi807@gmail.com">nathanaelkouassi807@gmail.com</a></li>
+        <li>Téléphone : +225 07 98 47 40 82</li>
+        <li>LinkedIn : <a href="https://www.linkedin.com/in/natanael" target="_blank">Mon profil LinkedIn</a></li>
+    </ul>
+</section>
+
+        <div class="nouvelle-recherche">
+            <input type="text" id="texte-recherche" placeholder="Tape ta recherche ici">
+            <button onclick="ajouterRecherche()">Ajouter</button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+     <div class="retour-menu">
+    <label>
+        <input type="radio" name="navigation" onclick="retourMenu()">
+        Retour au menu principal
+    </label>
+</div>
+    <footer id="footer">
+        <p>© 2026 Le site de Nathan</p>
+        <p>Créé par Natanael</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
